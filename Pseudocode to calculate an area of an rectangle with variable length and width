@@ -1,0 +1,13 @@
+
+    DECLARE length AS REAL
+    DECLARE width AS REAL
+    DECLARE area AS REAL
+
+    DISPLAY "Enter the length of the rectangle:"
+    READ length
+    DISPLAY "Enter the width of the rectangle:"
+    READ width
+
+    SET area = length * width
+
+    DISPLAY "The area of the rectangle is: ", area
