@@ -1,0 +1,8 @@
+START
+  SET length = 12
+  SET width = 8
+  
+  SET area = length * width
+  
+  PRINT area
+END
